@@ -1,0 +1,5 @@
+## IDF Component Manager manifest
+## Pulls ESP-SR (WakeNet + MultiNet) automatically at build time.
+dependencies:
+  idf: ">=5.1"
+  espressif/esp-sr: "^1.4.2"
